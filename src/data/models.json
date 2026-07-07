@@ -1,0 +1,29 @@
+[
+  {
+    "id": "nordic-75",
+    "name": "Nordic 75",
+    "area": 75,
+    "bedrooms": 2,
+    "basePrice": 10875000,
+    "image": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&q=80",
+    "description": "Компактный скандинавский дом для пары с панорамным видом на лес"
+  },
+  {
+    "id": "forest-120",
+    "name": "Forest 120",
+    "area": 120,
+    "bedrooms": 3,
+    "basePrice": 17400000,
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
+    "description": "Просторный семейный дом с террасой и двумя этажами"
+  },
+  {
+    "id": "horizon-180",
+    "name": "Horizon 180",
+    "area": 180,
+    "bedrooms": 4,
+    "basePrice": 30240000,
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80",
+    "description": "Флагманская резиденция с крышной террасой и панорамным остеклением"
+  }
+]

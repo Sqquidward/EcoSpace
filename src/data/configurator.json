@@ -1,0 +1,69 @@
+{
+  "areaMin": 50,
+  "areaMax": 250,
+  "areaDefault": 120,
+  "baseInstallDays": 45,
+  "floors": [
+    {
+      "id": "single",
+      "label": "1 этаж",
+      "pricePerSqm": 145000,
+      "daysAdd": 0
+    },
+    {
+      "id": "double",
+      "label": "2 этажа",
+      "pricePerSqm": 155000,
+      "daysAdd": 12
+    },
+    {
+      "id": "rooftop",
+      "label": "С террасой на крыше",
+      "pricePerSqm": 168000,
+      "daysAdd": 18
+    }
+  ],
+  "facades": [
+    {
+      "id": "yakisugi",
+      "label": "Обожжённое дерево Yakisugi",
+      "price": 0
+    },
+    {
+      "id": "thermowood",
+      "label": "Термолиственница",
+      "price": 450000
+    },
+    {
+      "id": "fiber",
+      "label": "Фиброцементные панели",
+      "price": 280000
+    }
+  ],
+  "options": [
+    {
+      "id": "panoramic",
+      "label": "Панорамное остекление с подогревом",
+      "price": 890000,
+      "daysAdd": 5
+    },
+    {
+      "id": "solar",
+      "label": "Автономная солнечная станция",
+      "price": 1250000,
+      "daysAdd": 7
+    },
+    {
+      "id": "fireplace",
+      "label": "Каминная зона",
+      "price": 620000,
+      "daysAdd": 3
+    },
+    {
+      "id": "landscape",
+      "label": "Ландшафтная интеграция",
+      "price": 980000,
+      "daysAdd": 10
+    }
+  ]
+}
